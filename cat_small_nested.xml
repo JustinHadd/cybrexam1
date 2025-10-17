@@ -1,0 +1,10 @@
+<!DOCTYPE cat [
+  <!ENTITY a "ha">
+  <!ENTITY b "&a;&a;">
+  <!ENTITY c "&b;&b;">
+  <!ENTITY d "&c;&c;">
+]>
+<cat>
+  <name>&d;</name>
+  <owner>Alice</owner>
+</cat>
